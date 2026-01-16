@@ -1,0 +1,23 @@
+{
+  "name": "playwright-shopping",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/luisarmandobr/playwright-shopping.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/luisarmandobr/playwright-shopping/issues"
+  },
+  "homepage": "https://github.com/luisarmandobr/playwright-shopping#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.9"
+  }
+}
